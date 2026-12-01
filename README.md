@@ -100,7 +100,3 @@ Marlena Szeligowska, Paweł Twardowski, Marta Głuchowska, Mateusz Ormańczyk, W
 Effects of ecosystem reorganization on summer abundance trajectories of key copepods across Kongsfjorden and adjacent waters (1996-2024)
 
 ```
-
-## License
-
-This project is distributed under the 
