@@ -1,8 +1,8 @@
 # ann_models_zooplankton
 
-# Environmental Data Analysis and Modeling
+# ANN modeling of key zooplanton species abundance
 
-This repository contains code, data, and workflows for environmental data analysis and predictive modeling. The project combines observational and remotely sensed environmental data with statistical and machine learning approaches to investigate ecosystem dynamics and environmental variability.
+This repository contains code, data, and workflows for ANN modeling of key zooplanton species abundance. The project combines observational and remotely sensed environmental data with statistical and machine learning approaches to investigate ecosystem dynamics and environmental variability in Kongsfjorden and adjacent waters.
 
 ## Repository Structure
 
@@ -43,13 +43,13 @@ Input data are located in the `data/` directory.
 
 ## Running the Analysis
 
-1. Activate the environment
+Activate the environment
 
 ```bash
 conda activate <environment_name>
 ```
 
-2. Launch Jupyter Notebook
+Launch Jupyter Notebook
 After activating the environment, start Jupyter Notebook:
 
 ```bash
@@ -57,8 +57,7 @@ jupyter notebook
 ```
 This will open a Jupyter interface in your default web browser.
 
-3. Run the notebooks
-Navigate to the notebook directory and open the desired notebook (.ipynb file).
+Run the notebooks. Navigate to the notebook directory and open the desired notebook (.ipynb file).
 
 Individual scripts can be executed separately depending on the selected species.
 
@@ -79,7 +78,6 @@ The workflow generates:
 - Statistical summaries
 - Figures and visualizations
 
-Results are saved in the `results/` and/or `figures/` directories.
 
 ## Reproducibility
 
@@ -98,10 +96,9 @@ To reproduce the analysis:
 If you use this repository in your research, please cite:
 
 ```text
-Author(s). Year.
-Title of accompanying manuscript or dataset.
-Journal (if available).
-DOI: xxx
+Marlena Szeligowska, Paweł Twardowski, Marta Głuchowska, Mateusz Ormańczyk, Weronika Patuła, Anna Olszewska, Allison Bailey, Anette Wold, Sławomir Kwaśniewski. 2026.
+Effects of ecosystem reorganization on summer abundance trajectories of key copepods across Kongsfjorden and adjacent waters (1996-2024)
+
 ```
 
 ## License
