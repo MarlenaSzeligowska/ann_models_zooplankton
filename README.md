@@ -28,6 +28,7 @@ The project was developed in Python and uses packages specified in:
 ```bash
 conda env create -f environment.yml
 conda activate <environment_name>
+conda install -c conda-forge notebook
 ```
 
 ### Install Using pip
